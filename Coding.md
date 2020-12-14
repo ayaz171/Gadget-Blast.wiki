@@ -1,0 +1,1 @@
+[Coding Standard](https://github.com/ayaz171/Gadget-Blast/blob/master/coding%20standard.docx)
